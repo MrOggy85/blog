@@ -4,7 +4,7 @@ description: Record the app, hand the traffic to an agent, get a tool you own
 slug: your-kids-app-your-cli
 date: 01/12/2026
 img: img/your-kids-app-your-cli.webp
-alt: 'A pastel kids app on a phone, its traffic flowing into a terminal that lists the letters'
+alt: 'Pixel art: a kid in pajamas mashing a tablet, while a sweating dad at his desk runs ./kids letters in a terminal'
 width: 1280
 height: 720
 ---
