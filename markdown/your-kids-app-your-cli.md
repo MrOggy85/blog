@@ -4,7 +4,7 @@ description: Record the app, hand the traffic to an agent, get a tool you own
 slug: your-kids-app-your-cli
 date: 01/12/2026
 img: img/your-kids-app-your-cli.webp
-alt: 'Pixel art: a kid in pajamas mashing a tablet, while a sweating dad at his desk runs ./kids letters in a terminal'
+alt: 'A worn-out dad kneeling among toys, holding a tablet, wired into a glowing tangle of cables, screens and app icons'
 width: 1280
 height: 720
 ---
