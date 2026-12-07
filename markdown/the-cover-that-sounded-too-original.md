@@ -54,10 +54,8 @@ Can you just take someone's song, record it, and put it out under your own name?
 
 Turns out: yes. A song has two separate copyrights.
 
-| What | Owned by | Does a cover use it? |
-|---|---|---|
-| The **song** (melody + lyrics) | The songwriters, via their publisher | Yes, you need a license |
-| The **recording** (Andy Williams, 1963) | The record label | No |
+- The **song** (melody + lyrics), owned by the songwriters via their publisher. A cover uses it, so you need a license.
+- The **recording** (Andy Williams, 1963), owned by the record label. A cover doesn't touch it.
 
 And the license for the song is not something you have to beg for. In the US, once a song has been released, anyone can record and sell their own version. You don't ask. You pay a fixed rate per copy or stream to the songwriters' side. It's called a _compulsory mechanical license_: the owner can't say no. Streaming services pay it through a central collecting society.
 
