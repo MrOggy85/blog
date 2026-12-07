@@ -3,6 +3,10 @@ title: The Cover That Sounded Too Original
 description: Shazam told me a YouTuber sang a 1963 Christmas classic. I was sure I had caught someone poisoning the algorithm. I was wrong, and then I learned how covers actually work.
 slug: the-cover-that-sounded-too-original
 date: 06/12/2026
+img: img/the-cover-that-sounded-too-original.webp
+alt: A vinyl record with a label split between 1963 and 2024, a magnifying glass with a question mark, and coins falling toward a songwriter's pen
+width: 1280
+height: 720
 ---
 
 A Christmas song was playing. I pulled out Shazam. "It's the Most Wonderful Time of the Year", the classic, the Andy Williams one. Except Shazam said: **jschlatt**.
