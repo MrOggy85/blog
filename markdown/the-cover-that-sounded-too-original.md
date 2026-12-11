@@ -4,9 +4,9 @@ description: Shazam told me a YouTuber sang a 1963 Christmas classic. I was sure
 slug: the-cover-that-sounded-too-original
 date: 08/12/2026
 img: img/the-cover-that-sounded-too-original.webp
-alt: A detective in a deerstalker hat examining a spinning record with a magnifying glass, a Christmas tree and a snowy pagoda behind him
-width: 1600
-height: 900
+alt: A young man singing into a vintage microphone, his shadow on the wall a 1960s crooner in a tuxedo
+width: 1024
+height: 576
 ---
 
 A Christmas song was playing. I pulled out Shazam. "It's the Most Wonderful Time of the Year", the classic, the Andy Williams one. Except Shazam said: **jschlatt**.
@@ -17,7 +17,7 @@ tl;dr: **I thought I had caught someone gaming the algorithm. He is real, the re
 
 # Act 1: I Caught Someone (I Thought)
 
-![inception spinner](gifs/inception_spinner.gif)
+![A hand holding a phone with a glowing sound wave up to an old wooden radio, a Christmas tree behind](img/the-cover-that-sounded-too-original-act1.webp)
 
 I tapped through to the artist page. A bio that reads like Wikipedia. YouTuber, entrepreneur, singer, voice actor. Minecraft servers. An energy drink company. A debut album, *A Very 1999 Christmas*. Millions of views.
 
@@ -35,7 +35,7 @@ A declined draft. Generated-looking bio. A song that sounds identical to the ori
 
 # Act 2: He Exists
 
-![han solo shrug gun](gifs/han_solo_shrug_gun.gif)
+![Two vinyl records side by side, one worn from the 1960s and one brand new, a magnifying glass between them](img/the-cover-that-sounded-too-original-act2.webp)
 
 So we investigated, assuming it was fake.
 
@@ -52,7 +52,7 @@ The jazz arranger claim, by the way, never showed up anywhere else. That one sta
 
 # Act 3: So Is That Even Allowed?
 
-![tron bike tunnel](gifs/tron_bike_tunnel.gif)
+![An old handwritten music score and a new vinyl record side by side on a lawyer's desk under a green lamp](img/the-cover-that-sounded-too-original-act3.webp)
 
 Can you just take someone's song, record it, and put it out under your own name? With the same title and the same lyrics?
 
@@ -71,7 +71,7 @@ In Japan the idea is the same, but JASRAC collects for most songs.
 
 # The Real Winner
 
-![bladerunner sit stairs snow](gifs/bladerunner_sit_stairs_snow.gif)
+![A vintage jukebox on a snowy neon street at night, gold coins pouring out of it](img/the-cover-that-sounded-too-original-winner.webp)
 
 Here is the part that stuck with me. jschlatt owns his recording and keeps what it earns. But every time his version plays — on Spotify, in a store, in my Shazam — Eddie Pola and George Wyle's side gets paid. They wrote the song in 1963. Andy Williams' version still plays every December. And now there is one more version paying them.
 
