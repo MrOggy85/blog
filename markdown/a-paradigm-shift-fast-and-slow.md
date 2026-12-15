@@ -83,4 +83,4 @@ In practice, that means setting up the right monitors. Vercel laid this out well
 
 Then there is steering: what context the agents get, what capabilities they have, and how to keep them secure when anything they read can try to give them instructions (prompt injection).
 
-My colleague is worried about the code. I get it. I was too. But I think the interesting problems have moved, and I would rather be early on the new ones than late on the old ones.
+As developers, we have always worried about the code: design patterns, naming, semicolons. Those problems are still here. But a new set of problems has arrived, and that is where I choose to put my attention.
