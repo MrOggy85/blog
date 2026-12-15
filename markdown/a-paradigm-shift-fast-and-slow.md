@@ -67,6 +67,8 @@ Fast in the sense that every month a new, more intelligent model comes out, a ne
 
 Slow in the sense that it takes time for people to embrace this new world. I know, because it took time for me.
 
+We are all on our own journey. A recent episode of the Machine Gods podcast, [The 5 Stages of AI Grief](https://www.npr.org/2026/12/04/nx-s1-6064131/the-5-stages-of-ai-grief), puts it as the five stages of grief: denial, anger, bargaining, depression and acceptance. We are all grieving what we are losing, coping with the change, and slowly accepting and adapting to the new reality.
+
 # The New Problems
 
 ![A conductor in silhouette in front of an orchestra of white robots playing violins and cellos](img/a-paradigm-shift-fast-and-slow-ensemble.webp)
