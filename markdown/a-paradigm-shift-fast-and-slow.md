@@ -15,7 +15,7 @@ I talked about the idea of **Outcome Review** rather than Code Review. That look
 
 One of my colleagues pushed back, vigorously. That is not how a programmer should be, he said. We as programmers need to care about the code, and LLMs can't write good code.
 
-And I realized, again, how early I am. And how many are still in the previous paradigm.
+It stayed with me after lunch. Not long ago, I would have said exactly the same thing.
 
 tl;dr: **We are in the middle of a paradigm shift. It is not breaking news. But it is a personal realization.**
 
