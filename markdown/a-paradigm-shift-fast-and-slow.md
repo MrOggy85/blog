@@ -47,7 +47,7 @@ I know I sound like a believer now. I wasn't. I struggled with this, and I resis
 
 The coding agents of late 2025 were pretty good. But they made mistakes, and they could not handle large and diverse prompts.
 
-Then they improved, rapidly, all through 2026. Today they are better at coding than the average programmer. You can throw any thoughts and ideas at them and they handle it. They push back, give counterarguments and correct you.
+Then they improved, rapidly, all through 2026. First they became better at coding than the average programmer. Now they are better than most of us, me included. You can throw any thoughts and ideas at them and they handle it. They push back, give counterarguments and correct you.
 
 So I changed, slowly. I was so skeptical. And now I am a believer.
 
@@ -63,7 +63,7 @@ Slow in the sense that it takes time for people to embrace this new world. I kno
 
 So I am trying to see the new problems, and focus on them instead of the problems of the past.
 
-I have accepted that an AI can write better code than me. That it can complete a ticket faster than me. That it can read and understand more of the communication that happens all around me than I can.
+I have accepted that an AI can now write better code than me. That it can complete a ticket faster than me. That it can read and understand more of the communication that happens all around me than I can.
 
 What is left for me is to orchestrate. I am the conductor, and the AI agents are the ensemble. The challenge is to make sure the agents stay in tune.
 
