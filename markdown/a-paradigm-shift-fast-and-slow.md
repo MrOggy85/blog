@@ -53,7 +53,7 @@ I know I sound like a believer now. I wasn't. I struggled with this, and I resis
 
 The coding agents of late 2025 were pretty good. But they made mistakes, and they could not handle large and diverse prompts.
 
-Then they improved, rapidly, all through 2026. First they became better at coding than the average programmer. Now they are better than most of us, me included. You can throw any thoughts and ideas at them and they handle it. They push back, give counterarguments and correct you.
+Then they improved, rapidly, all through 2026. First they became better at coding than the average programmer, which means better than me. Now they are better than most programmers. You can throw any thoughts and ideas at them and they handle it. They push back, give counterarguments and correct you.
 
 So I changed, slowly. I was so skeptical. And now I am a believer.
 
