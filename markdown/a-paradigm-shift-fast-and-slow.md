@@ -4,9 +4,9 @@ description: At lunch I said we should review outcomes, not code. A colleague pu
 slug: a-paradigm-shift-fast-and-slow
 date: 15/12/2026
 img: img/a-paradigm-shift-fast-and-slow.webp
-alt: TODO
-width: 1280
-height: 720
+alt: A developer at his desk at night raising a hand like a conductor, glowing string players floating above his monitors
+width: 1184
+height: 672
 ---
 
 Today at lunch I had a discussion with some colleagues about AI agents. I was sharing some of my thoughts from the AI Engineer Summit, which I went to the day before.
@@ -20,6 +20,8 @@ And I realized, again, how early I am. And how many are still in the previous pa
 tl;dr: **We are in the middle of a paradigm shift. It is not breaking news. But it is a personal realization.**
 
 # Outcome Review
+
+![A developer clicking through a finished app on a laptop, coffee beside it, morning light](img/a-paradigm-shift-fast-and-slow-outcome.webp)
 
 The idea came from Vercel's talk at the summit.
 
@@ -37,11 +39,15 @@ I don't care about semicolons, lint rules or variable naming. I still care about
 
 # My Colleague Has a Point
 
+![Three colleagues at a lunch table in an office cafeteria, one arguing with both hands](img/a-paradigm-shift-fast-and-slow-lunch.webp)
+
 The code is still important. AI agents can create tech debt. They can break things that only show up further down the line.
 
 That is why I still look at the structure, the architecture and the packages. But not at every line.
 
 # How I Got Convinced
+
+![A skeptical man with folded arms looking at a small robot holding up a paper airplane](img/a-paradigm-shift-fast-and-slow-convinced.webp)
 
 I know I sound like a believer now. I wasn't. I struggled with this, and I resisted.
 
@@ -53,6 +59,8 @@ So I changed, slowly. I was so skeptical. And now I am a believer.
 
 # Fast and Slow
 
+![A crowd rushing across a wet crosswalk in a blur, one man standing still in the middle looking up](img/a-paradigm-shift-fast-and-slow-fast-slow.webp)
+
 There really is a paradigm shift going on right now. It is happening fast, but also slow.
 
 Fast in the sense that every month a new, more intelligent model comes out, a new capability lets AI do more, and companies embrace these tools at a rapid speed.
@@ -60,6 +68,8 @@ Fast in the sense that every month a new, more intelligent model comes out, a ne
 Slow in the sense that it takes time for people to embrace this new world. I know, because it took time for me.
 
 # The New Problems
+
+![A conductor in silhouette in front of an orchestra of white robots playing violins and cellos](img/a-paradigm-shift-fast-and-slow-ensemble.webp)
 
 So I am trying to see the new problems, and focus on them instead of the problems of the past.
 
