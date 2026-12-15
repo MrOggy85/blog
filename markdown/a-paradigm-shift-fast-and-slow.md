@@ -73,7 +73,7 @@ We are all on our own journey. A recent episode of the Machine Gods podcast, [Th
 
 ![A conductor in silhouette in front of an orchestra of white robots playing violins and cellos](img/a-paradigm-shift-fast-and-slow-ensemble.webp)
 
-So I am trying to see the new problems, and focus on them instead of the problems of the past.
+Where I am on my own journey, I am trying to learn what the new problems are.
 
 I have accepted that an AI can now write better code than me. That it can complete a ticket faster than me. That it can read and understand more of the communication that happens all around me than I can.
 
