@@ -9,7 +9,7 @@ width: 1184
 height: 672
 ---
 
-Today at lunch I had a discussion with some colleagues about AI agents. I was sharing some of my thoughts from the AI Engineer Summit, which I went to the day before.
+Today at lunch I had a discussion with some colleagues about AI agents. I was sharing some of my thoughts from [AI Engineering Summit Tokyo 2026](https://ai-engineering-summit-tokyo.findy-tools.io/2026-winter/en), which I went to the day before.
 
 I talked about the idea of **Outcome Review** rather than Code Review. That looking at every line of code is now in the past. That we need to focus on a higher level, and measure the outcome of each change rather than whether the code is well written.
 
@@ -23,7 +23,7 @@ tl;dr: **We are in the middle of a paradigm shift. It is not breaking news. But 
 
 ![A cartoon tube factory with conveyor belts everywhere; a robot inspects what comes out of a tube with a magnifying glass while a cat on a ladder watches it through binoculars](img/a-paradigm-shift-fast-and-slow-outcome.webp)
 
-The idea came from Vercel's talk at the summit.
+The idea came from Vercel's talk at the summit, [Building Self-Evolving Apps and Agents](https://ai-engineering-summit-tokyo.findy-tools.io/2026-winter/en#timetable) by Lindsey Simon, VP of Engineering at Vercel.
 
 This is how I work on a feature these days:
 
