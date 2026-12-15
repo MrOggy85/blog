@@ -61,12 +61,14 @@ Slow in the sense that it takes time for people to embrace this new world. I kno
 
 # The New Problems
 
-So I am trying to see the new problems, and focus on them instead of the problems of the past. Most of them are about **steering agents**:
+So I am trying to see the new problems, and focus on them instead of the problems of the past.
 
-- **Context.** What the agent knows when it starts, and what it should not have to know.
-- **Capabilities.** What the agent is allowed to do, and what it can reach.
-- **Security.** Prompt injection. An agent that reads the world can be told things by the world.
+I have accepted that an AI can write better code than me. That it can complete a ticket faster than me. That it can read and understand more of the communication that happens all around me than I can.
 
-> **[GAP (optional): one example of each from my own setup.]**
+What is left for me is to orchestrate. I am the conductor, and the AI agents are the ensemble. The challenge is to make sure the agents stay in tune.
+
+In practice, that means setting up the right monitors. Vercel laid this out well in their talk, comparing the signals of a web app with the signals of an agent. For a web app you watch things like errors and latency. For an agent you have to care about token cost, turns, tool failures, and so on. And you always work to improve the accuracy, measured on how your product or service actually works.
+
+Then there is steering: what context the agents get, what capabilities they have, and how to keep them secure when anything they read can try to give them instructions (prompt injection).
 
 My colleague is worried about the code. I get it. I was too. But I think the interesting problems have moved, and I would rather be early on the new ones than late on the old ones.
