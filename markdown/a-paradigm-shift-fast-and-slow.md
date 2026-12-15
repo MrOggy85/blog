@@ -23,13 +23,23 @@ tl;dr: **We are in the middle of a paradigm shift. It is not breaking news. But 
 
 The idea came from Vercel's talk at the summit.
 
-> **[GAP: what Outcome Review looks like when I do it. When I review a change now, what do I actually look at instead of the diff? One concrete example from my own work.]**
+This is how I work on a feature these days:
+
+1. I analyze the problem, with the help of Claude.
+2. I let Claude build it.
+3. I ask Claude to walk me through the change, so I can click around and test it myself.
+4. I take a quick look at the code and ask some follow-up questions.
+5. I put it up for review from my colleagues.
+
+To me, that is Outcome Review rather than Code Review. The code is still the fundamental artifact, but it is not my main focus. It's a slight shift in where my attention goes.
+
+I don't care about semicolons, lint rules or variable naming. I still care about code structure, architecture and packages.
 
 # My Colleague Has a Point
 
 The code is still important. AI agents can create tech debt. They can break things that only show up further down the line.
 
-I don't think the answer is to go back to reading every line. But the outcome has to include the code's health too, not only "it works today".
+That is why I still look at the structure, the architecture and the packages. But not at every line.
 
 # How I Got Convinced
 
