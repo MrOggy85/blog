@@ -37,7 +37,7 @@ To me, that is Outcome Review rather than Code Review. The code is still the fun
 
 I don't care about semicolons, lint rules or variable naming. I still care about code structure, architecture and packages.
 
-# My Colleague Has a Point
+# The Code Still Matters
 
 ![Three colleagues at a lunch table in an office cafeteria, one arguing with both hands](img/a-paradigm-shift-fast-and-slow-lunch.webp)
 
