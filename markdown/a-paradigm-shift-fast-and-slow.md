@@ -23,7 +23,7 @@ tl;dr: **We are in the middle of a paradigm shift. It is not breaking news. But 
 
 ![A cartoon tube factory with conveyor belts everywhere; a robot inspects what comes out of a tube with a magnifying glass while a cat on a ladder watches it through binoculars](img/a-paradigm-shift-fast-and-slow-outcome.webp)
 
-The idea came from Vercel's talk at the summit, [Building Self-Evolving Apps and Agents](https://ai-engineering-summit-tokyo.findy-tools.io/2026-winter/en#timetable) by Lindsey Simon, VP of Engineering at Vercel.
+The idea came from Vercel's talk at the summit, [Building Self-Evolving Apps and Agents](https://gamma.app/docs/When-our-agents-build-our-agents-Findy-AI-Engineering-Summit-0mt8lgx0zwacsre) by Lindsey Simon, VP of Engineering at Vercel.
 
 This is how I work on a feature these days:
 
@@ -79,8 +79,8 @@ I have accepted that an AI can now write better code than me. That it can comple
 
 What is left for me is to orchestrate. I am the conductor, and the AI agents are the ensemble. The challenge is to make sure the agents stay in tune.
 
-In practice, that means setting up the right monitors. Vercel laid this out well in their talk, comparing the signals of a web app with the signals of an agent. For a web app you watch things like errors and latency. For an agent you have to care about token cost, turns, tool failures, and so on. And you always work to improve the accuracy, measured on how your product or service actually works.
+In practice, that means setting up the right monitors. Vercel laid this out well in [their talk](https://gamma.app/docs/When-our-agents-build-our-agents-Findy-AI-Engineering-Summit-0mt8lgx0zwacsre), comparing the signals of a web app with the signals of an agent. For a web app you watch things like errors and latency. For an agent you have to care about token cost, turns, tool failures, and so on. And you always work to improve the accuracy, measured on how your product or service actually works.
 
-Then there is steering: what context the agents get, what capabilities they have, and how to keep them secure when anything they read can try to give them instructions (prompt injection).
+Then there is steering: what context the agents get, what capabilities they have, and how to keep them secure when anything they read can try to give them instructions ([prompt injection](https://simonwillison.net/tags/prompt-injection/)).
 
 As developers, we have always worried about the code: design patterns, naming, semicolons. Those problems are still here. But a new set of problems has arrived, and that is where I choose to put my attention.
