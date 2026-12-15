@@ -4,7 +4,7 @@ description: At lunch I said we should review outcomes, not code. A colleague pu
 slug: a-paradigm-shift-fast-and-slow
 date: 15/12/2026
 img: img/a-paradigm-shift-fast-and-slow.webp
-alt: A developer at his desk at night raising a hand like a conductor, glowing string players floating above his monitors
+alt: A cartoon orchestra in a grand opera house playing a laptop cello, a tuba of tangled cables and a computer-monitor piano
 width: 1184
 height: 672
 ---
@@ -21,7 +21,7 @@ tl;dr: **We are in the middle of a paradigm shift. It is not breaking news. But 
 
 # Outcome Review
 
-![A developer clicking through a finished app on a laptop, coffee beside it, morning light](img/a-paradigm-shift-fast-and-slow-outcome.webp)
+![A cartoon tube factory with conveyor belts everywhere; a robot inspects what comes out of a tube with a magnifying glass while a cat on a ladder watches it through binoculars](img/a-paradigm-shift-fast-and-slow-outcome.webp)
 
 The idea came from Vercel's talk at the summit.
 
@@ -39,7 +39,7 @@ I don't care about semicolons, lint rules or variable naming. I still care about
 
 # The Code Still Matters
 
-![Three colleagues at a lunch table in an office cafeteria, one arguing with both hands](img/a-paradigm-shift-fast-and-slow-lunch.webp)
+![A horrified developer in an Italian restaurant facing a towering plate of spaghetti full of keyboard keys and chips, a proud chef kissing his fingers](img/a-paradigm-shift-fast-and-slow-spaghetti.webp)
 
 The code is still important. AI agents can create tech debt. They can break things that only show up further down the line.
 
@@ -47,7 +47,7 @@ That is why I still look at the structure, the architecture and the packages. Bu
 
 # How I Got Convinced
 
-![A skeptical man with folded arms looking at a small robot holding up a paper airplane](img/a-paradigm-shift-fast-and-slow-convinced.webp)
+![A grumpy man with crossed arms glaring at a robot magician whose top hat produces a glowing smartphone app](img/a-paradigm-shift-fast-and-slow-convinced.webp)
 
 I know I sound like a believer now. I wasn't. I struggled with this, and I resisted.
 
@@ -59,7 +59,7 @@ So I changed, slowly. I was so skeptical. And now I am a believer.
 
 # Fast and Slow
 
-![A crowd rushing across a wet crosswalk in a blur, one man standing still in the middle looking up](img/a-paradigm-shift-fast-and-slow-fast-slow.webp)
+![A robot on a rocket zooms past developers riding giant snails, one reading the newspaper over coffee](img/a-paradigm-shift-fast-and-slow-fast-slow.webp)
 
 There really is a paradigm shift going on right now. It is happening fast, but also slow.
 
@@ -71,7 +71,7 @@ We are all on our own journey. A recent episode of the Machine Gods podcast, [Th
 
 # The New Problems
 
-![A conductor in silhouette in front of an orchestra of white robots playing violins and cellos](img/a-paradigm-shift-fast-and-slow-ensemble.webp)
+![A frazzled many-armed conductor waving batons at a chaotic band of little robots, a hooded figure sneaking in from the side, a giant coin meter spinning above](img/a-paradigm-shift-fast-and-slow-ensemble.webp)
 
 Where I am on my own journey, I am trying to learn what the new problems are.
 
