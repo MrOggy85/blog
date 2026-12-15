@@ -59,7 +59,7 @@ So I changed, slowly. I was so skeptical. And now I am a believer.
 
 # Fast and Slow
 
-![A robot on a rocket zooms past developers riding giant snails, one reading the newspaper over coffee](img/a-paradigm-shift-fast-and-slow-fast-slow.webp)
+![Agents in black suits and sunglasses rush past at superhuman speed, some running up the walls, around a confused office guy in a cardigan holding a coffee and a laptop](img/a-paradigm-shift-fast-and-slow-fast-slow.webp)
 
 There really is a paradigm shift going on right now. It is happening fast, but also slow.
 
